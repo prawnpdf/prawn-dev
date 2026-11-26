@@ -113,6 +113,9 @@ Lint/AmbiguousOperatorPrecedence:
 Lint/AmbiguousRange:
   Enabled: true
 
+Lint/ArgumentMismatch:
+  Enabled: true
+
 Lint/ArrayLiteralInRegexp:
   Enabled: true
 
@@ -125,7 +128,13 @@ Lint/ConstantReassignment:
 Lint/CopDirectiveSyntax:
   Enabled: true
 
+Lint/DataDefineOverride:
+  Enabled: true
+
 Lint/DeprecatedConstants:
+  Enabled: true
+
+Lint/DeprecatedReference:
   Enabled: true
 
 Lint/DuplicateBranch:
@@ -170,7 +179,13 @@ Lint/LambdaWithoutLiteralBlock:
 Lint/LiteralAssignmentInCondition:
   Enabled: true
 
+Lint/MisplacedMagicComment:
+  Enabled: true
+
 Lint/MixedCaseRange:
+  Enabled: true
+
+Lint/NameTypo:
   Enabled: true
 
 Lint/NoReturnInBeginEndBlocks:
@@ -215,6 +230,9 @@ Lint/SafeNavigationChain:
 Lint/SharedMutableDefault:
   Enabled: true
 
+Lint/SuperArgumentMismatch:
+  Enabled: true
+
 Lint/SuppressedExceptionInNumberConversion:
   Enabled: true
 
@@ -234,6 +252,9 @@ Lint/UnexpectedBlockArity:
   Enabled: true
 
 Lint/UnmodifiedReduceAccumulator:
+  Enabled: true
+
+Lint/UnreachablePatternBranch:
   Enabled: true
 
 Lint/UselessConstantScoping:
@@ -376,6 +397,9 @@ Style/DigChain:
 Style/DirEmpty:
   Enabled: true
 
+Style/DirectiveScope:
+  Enabled: true
+
 Style/DocumentDynamicEvalDefinition:
   Enabled: true
 
@@ -418,6 +442,9 @@ Style/FileEmpty:
   Enabled: true
 
 Style/FileNull:
+  Enabled: true
+
+Style/FileOpen:
   Enabled: true
 
 Style/FileRead:
@@ -480,6 +507,9 @@ Style/MapCompactWithConditionalBlock:
 Style/MapIntoArray:
   Enabled: true
 
+Style/MapJoin:
+  Enabled: true
+
 Style/MapToHash:
   Enabled: true
 
@@ -527,6 +557,9 @@ Style/NumberedParametersLimit:
 Style/ObjectThen:
   Enabled: true
 
+Style/OneClassPerFile:
+  Enabled: true
+
 Style/OpenStructUse:
   Enabled: true
 
@@ -536,6 +569,9 @@ Style/OperatorMethodCall:
 # This one would break our public API
 Style/OptionalBooleanParameter:
   Enabled: false
+
+Style/PartitionInsteadOfDoubleSelect:
+  Enabled: true
 
 Style/PercentLiteralDelimiters:
   PreferredDelimiters:
@@ -550,7 +586,13 @@ Style/PercentLiteralDelimiters:
     "%W": "[]"
     "%x": "()"
 
+Style/PredicateWithKind:
+  Enabled: true
+
 Style/QuotedSymbols:
+  Enabled: true
+
+Style/ReduceToHash:
   Enabled: true
 
 Style/RedundantArgument:
@@ -592,6 +634,9 @@ Style/RedundantInterpolationUnfreeze:
 Style/RedundantLineContinuation:
   Enabled: true
 
+Style/RedundantMinMaxBy:
+  Enabled: true
+
 Style/RedundantRegexpArgument:
   Enabled: true
 
@@ -614,6 +659,12 @@ Style/ReverseFind:
   Enabled: true
 
 Style/SafeNavigationChainLength:
+  Enabled: true
+
+Style/SelectByKind:
+  Enabled: true
+
+Style/SelectByRange:
   Enabled: true
 
 Style/SelectByRegexp:
@@ -641,6 +692,12 @@ Style/SuperWithArgsParentheses:
   Enabled: true
 
 Style/SwapValues:
+  Enabled: true
+
+Style/TallyMethod:
+  Enabled: true
+
+Style/TimeNow:
   Enabled: true
 
 Style/TrailingCommaInArguments:
@@ -724,6 +781,9 @@ Performance/Sum:
 Performance/ZipWithoutBlock:
   Enabled: true
 
+RSpec/DiscardedMatcher:
+  Enabled: true
+
 RSpec/ExampleLength:
   Enabled: false
 
@@ -731,6 +791,9 @@ RSpec/IncludeExamples:
   Enabled: true
 
 RSpec/LeakyLocalVariable:
+  Enabled: true
+
+RSpec/MatchWithSimpleRegex:
   Enabled: true
 
 RSpec/MultipleExpectations:
